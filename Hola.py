@@ -1,0 +1,1 @@
+print("Segunda versión: Saludo inicial")
